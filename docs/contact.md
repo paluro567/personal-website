@@ -20,7 +20,7 @@ I’m based in Avon, Connecticut. Get in touch about Python engineering, investm
     </span>
     <span class="contact-info">
       <span class="contact-label">LinkedIn</span>
-      <span class="contact-value">peter-luro-a233a1148</span>
+      <span class="contact-value">Peter Luro</span>
     </span>
   </a>
 
