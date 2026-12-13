@@ -3,6 +3,31 @@
   display: none !important;
 }
 
+/* ── Show the PL logo and tab bar wherever the five tabs fit (480px+).
+      Material hides both below 1220px; phones keep the hamburger menu. ── */
+@media screen and (min-width: 30em) and (max-width: 76.234375em) {
+  .md-tabs {
+    display: block;
+  }
+
+  .md-header__button.md-logo {
+    display: inline-block;
+  }
+
+  .md-header__button[for="__drawer"] {
+    display: none;
+  }
+}
+
+/* ── Mobile menu: show only the PL logo (home link), not the site name ── */
+@media screen and (max-width: 76.234375em) {
+  .md-nav--primary > .md-nav__title {
+    font-size: 0;
+    height: 4rem;
+    padding-top: 0;
+  }
+}
+
 /* ── Home page hero card ──────────────────────────────────────── */
 .hero-card {
   margin-bottom: 1.5rem;
@@ -65,6 +90,7 @@
 
 .profile-actions .md-button {
   margin: 0;
+  padding: 0.625em 1em;
 }
 
 .profile-body p:first-child {
