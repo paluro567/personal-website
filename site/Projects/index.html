@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Software Engineer · Python, SQL & Azure · Investment & Risk Systems">
+        <meta name="description" content="Software Engineer · Investment & Risk Data Platforms">
       
       
       
@@ -365,27 +365,27 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#gear-enterprise-reporting-platform" class="md-nav__link">
+  <a href="#talql" class="md-nav__link">
     <span class="md-ellipsis">
-      GEAR · Enterprise Reporting Platform
+      TalQL · On-Demand Market Data and Valuation
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#talql-on-demand-market-data-and-valuation-apis" class="md-nav__link">
-    <span class="md-ellipsis">
-      TalQL · On-Demand Market Data and Valuation APIs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#project-stellar-financial-data-pipelines" class="md-nav__link">
+  <a href="#stellar" class="md-nav__link">
     <span class="md-ellipsis">
       Project Stellar · Financial Data Pipelines
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gear" class="md-nav__link">
+    <span class="md-ellipsis">
+      GEAR · Investment and Actuarial Reporting
     </span>
   </a>
   
@@ -419,20 +419,35 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#personal-trading-signal-and-execution-system" class="md-nav__link">
+  <a href="#personal-projects" class="md-nav__link">
     <span class="md-ellipsis">
-      Personal · Trading Signal and Execution System
+      Personal Projects
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Personal Projects">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#trading-signal-and-execution-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trading Signal and Execution System
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#personal-market-data-analysis-tools" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#market-data-analysis-tools" class="md-nav__link">
     <span class="md-ellipsis">
-      Personal · Market Data Analysis Tools
+      Market Data Analysis Tools
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -531,27 +546,27 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#gear-enterprise-reporting-platform" class="md-nav__link">
+  <a href="#talql" class="md-nav__link">
     <span class="md-ellipsis">
-      GEAR · Enterprise Reporting Platform
+      TalQL · On-Demand Market Data and Valuation
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#talql-on-demand-market-data-and-valuation-apis" class="md-nav__link">
-    <span class="md-ellipsis">
-      TalQL · On-Demand Market Data and Valuation APIs
-    </span>
-  </a>
-  
-</li>
-      
-        <li class="md-nav__item">
-  <a href="#project-stellar-financial-data-pipelines" class="md-nav__link">
+  <a href="#stellar" class="md-nav__link">
     <span class="md-ellipsis">
       Project Stellar · Financial Data Pipelines
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#gear" class="md-nav__link">
+    <span class="md-ellipsis">
+      GEAR · Investment and Actuarial Reporting
     </span>
   </a>
   
@@ -585,20 +600,35 @@
 </li>
       
         <li class="md-nav__item">
-  <a href="#personal-trading-signal-and-execution-system" class="md-nav__link">
+  <a href="#personal-projects" class="md-nav__link">
     <span class="md-ellipsis">
-      Personal · Trading Signal and Execution System
+      Personal Projects
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="Personal Projects">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#trading-signal-and-execution-system" class="md-nav__link">
+    <span class="md-ellipsis">
+      Trading Signal and Execution System
     </span>
   </a>
   
 </li>
-      
-        <li class="md-nav__item">
-  <a href="#personal-market-data-analysis-tools" class="md-nav__link">
+        
+          <li class="md-nav__item">
+  <a href="#market-data-analysis-tools" class="md-nav__link">
     <span class="md-ellipsis">
-      Personal · Market Data Analysis Tools
+      Market Data Analysis Tools
     </span>
   </a>
+  
+</li>
+        
+      </ul>
+    </nav>
   
 </li>
       
@@ -618,16 +648,45 @@
 
 
 <h1 id="projects">Projects</h1>
-<h2 id="gear-enterprise-reporting-platform">GEAR · Enterprise Reporting Platform</h2>
-<p>Investment and actuarial teams relied on recurring SQL extracts, Excel preparation, and manual distribution. I helped automate that work through GEAR, a Python platform that generates formatted Excel reports on demand and on a schedule.</p>
-<p>I refactored the reporting engine to update workbook XML directly so generated reports preserve their Excel template formatting. I built a smoke-test suite covering 67 report configurations and Azure DevOps pipelines that deploy the web application and report workers to Azure Container Apps and Jobs.</p>
-<p>I delivered 44 automated reporting workflows, saving an estimated 68 person-days per month. The production report job recorded 5,450 successful executions over a 30-day period. I received Talcott’s ACE Award for my work on GEAR.</p>
+<h2 id="talql">TalQL · On-Demand Market Data and Valuation</h2>
+<p><strong>The problem.</strong> Risk teams needed market data, base valuations, and scenario NPVs when their work called for them. Those runs take far longer than a web request should stay open, so users needed a way to start a run and come back to it later.</p>
+<p><strong>What I built.</strong> I designed and implemented the parameterized FastAPI framework at the center of TalQL. A user chooses the workflow and its run parameters in the request, and the market data, base valuation, and scenario NPV workflows all go through the same path for starting a run and reporting its status. The workflows use Bloomberg market data to build valuation environments.</p>
+<p><strong>Why the work runs as jobs.</strong> The API doesn’t run the calculations itself. Each request starts an Azure Container Apps Job and returns a batch ID right away. The run gets its own container, so a long valuation doesn’t tie up the API, and compute is used only while a run is active.</p>
+<p><strong>Tracking a run.</strong> Users check a run’s status by batch ID at any point after the initial request returns. The API uses Microsoft Entra ID authentication and role-based access.</p>
+<p><strong>My part.</strong> I owned the framework’s design and implementation. The Azure environment it runs in was shared work with the wider team.</p>
+<div class="project-meta">
+  <span class="tech-badge">Python</span>
+  <span class="tech-badge">FastAPI</span>
+  <span class="tech-badge">Azure Container Apps Jobs</span>
+  <span class="tech-badge">Microsoft Entra ID</span>
+  <span class="tech-badge">Bloomberg market data</span>
+</div>
+
 <hr />
-<h2 id="talql-on-demand-market-data-and-valuation-apis">TalQL · On-Demand Market Data and Valuation APIs</h2>
-<p>I developed FastAPI services that let users trigger market data, base valuation, and scenario NPV workflows on demand. The API starts asynchronous Azure jobs and exposes run status by batch ID, so users can track a run after the initial request returns. The service uses Microsoft Entra ID authentication and role-based access.</p>
+<h2 id="stellar">Project Stellar · Financial Data Pipelines</h2>
+<p><strong>My role.</strong> I’m the technical lead for Project Stellar. I lead delivery of the Microsoft Fabric and PySpark pipelines that support the Nippon Life reinsurance transaction, and I implemented their ingestion, validation, and reconciliation steps for policy and financial data.</p>
+<p><strong>How the pipelines work.</strong> The pipelines ingest policy and financial data into Microsoft Fabric, validate it with PySpark, and reconcile it before it is used for the transaction work. Because validation and reconciliation are steps inside the pipelines, data problems surface during a run instead of after the data has been handed off.</p>
+<div class="project-meta">
+  <span class="tech-badge">Microsoft Fabric</span>
+  <span class="tech-badge">PySpark</span>
+  <span class="tech-badge">Python</span>
+</div>
+
 <hr />
-<h2 id="project-stellar-financial-data-pipelines">Project Stellar · Financial Data Pipelines</h2>
-<p>I led technical delivery of Microsoft Fabric and PySpark pipelines supporting the Nippon Life reinsurance transaction. The pipelines ingested, validated, and reconciled policy and financial data.</p>
+<h2 id="gear">GEAR · Investment and Actuarial Reporting</h2>
+<p><strong>The problem.</strong> Investment, risk, and actuarial teams relied on recurring SQL extracts, Excel preparation, and manual distribution. GEAR is a Python platform that generates their formatted Excel reports on demand and on a schedule. Each report starts from an Excel template the team already uses, so the output has to keep that template’s formatting. Libraries that open and resave a workbook rebuild the whole file, and formatting they don’t fully support can change or disappear.</p>
+<p><strong>The decision.</strong> I refactored the reporting engine to update the workbook XML directly. An .xlsx file is a zip of XML parts, so the engine writes query results into the sheet data and leaves the template’s styles and layout as the template author set them.</p>
+<p><strong>Testing and deployment.</strong> Every report runs through that engine, so I built a smoke-test suite covering 67 report configurations to catch regressions when the engine changes. I also built the Azure DevOps pipelines that deploy GEAR’s web application and report workers to Azure Container Apps and Jobs.</p>
+<p><strong>My contribution.</strong> I delivered 44 automated reporting workflows, saving an estimated 68 person-days of manual work per month. I received Talcott’s ACE Award for my work on GEAR.</p>
+<p><strong>Platform throughput.</strong> GEAR’s production report job recorded 5,450 successful executions over a 30-day period.</p>
+<div class="project-meta">
+  <span class="tech-badge">Python</span>
+  <span class="tech-badge">SQL</span>
+  <span class="tech-badge">Excel / Open XML</span>
+  <span class="tech-badge">Azure Container Apps and Jobs</span>
+  <span class="tech-badge">Azure DevOps</span>
+</div>
+
 <hr />
 <h2 id="file-delivery-sla-monitoring">File Delivery SLA Monitoring</h2>
 <p>I built a Python and SQL system that checks whether daily and monthly files arrive by their deadlines. It applies U.S. and Japanese business calendars, time zones, and grace periods, records outcomes in SQL Server, and alerts teams when files miss their deadlines.</p>
@@ -638,12 +697,17 @@
 <h2 id="optum-speech-recognition-data-pipelines">Optum · Speech Recognition Data Pipelines</h2>
 <p>I built Python pipelines for healthcare audio and metadata and automated batch processing and monitoring with Jenkins. I also developed and evaluated speech-recognition models in Azure Machine Learning, comparing accuracy across experiments.</p>
 <hr />
-<h2 id="personal-trading-signal-and-execution-system">Personal · Trading Signal and Execution System</h2>
-<p>I built a Python system that monitors intraday market data, evaluates EMA crossovers and breakout conditions, and submits orders through Alpaca. I built it to understand the engineering involved in taking a trading rule from a market-data signal to an order.</p>
-<hr />
-<h2 id="personal-market-data-analysis-tools">Personal · Market Data Analysis Tools</h2>
-<p>I built Python scripts for historical stock analysis, intraday screening, and valuation comparisons across watchlists. The tools cover RSI-based signals, P/E screening, and historical price patterns.</p>
-<p><a href="https://github.com/paluro567">GitHub</a></p>
+<h2 id="personal-projects">Personal Projects</h2>
+<h3 id="trading-signal-and-execution-system">Trading Signal and Execution System</h3>
+<p>I built a Python system that takes a trading rule from market data to an order, to understand the engineering involved at each step.</p>
+<ul>
+<li><strong>Market data ingestion:</strong> pulls intraday prices from Alpha Vantage and Yahoo Finance and computes 5-, 9-, 20-, and 180-period EMAs.</li>
+<li><strong>Signal evaluation:</strong> checks EMA crossovers and resistance breakouts across a watchlist.</li>
+<li><strong>Order execution:</strong> submits market, stop-loss, and trailing-stop orders through the Alpaca API and tracks day trades to stay within pattern day trader limits.</li>
+</ul>
+<p><a href="https://github.com/paluro567/trade-system">View the repository on GitHub</a></p>
+<h3 id="market-data-analysis-tools">Market Data Analysis Tools</h3>
+<p>I built Python scripts for historical stock analysis, intraday screening, and valuation comparisons across watchlists. They cover RSI-based signals, P/E screening, and historical price patterns, and live in the same <a href="https://github.com/paluro567/trade-system">repository</a>.</p>
 
 
 

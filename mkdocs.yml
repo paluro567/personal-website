@@ -1,5 +1,5 @@
 site_name: Peter Luro
-site_description: Software Engineer · Python, SQL & Azure · Investment & Risk Systems
+site_description: Software Engineer · Investment & Risk Data Platforms
 
 nav:
   - Home: index.md

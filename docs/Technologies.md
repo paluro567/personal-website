@@ -1,9 +1,15 @@
 # Technologies
 
-| Area | How I use it |
+Tools I’ve used in production. The [Projects](Projects.md) page shows the work behind them.
+
+| Tools | Production use |
 | --- | --- |
-| Python and SQL | Build API services, batch workflows, and validation pipelines. Work with pandas, NumPy, PySpark, SQL Server, and Oracle. |
-| Backend and Azure | Build FastAPI services and deploy containerized applications and jobs with Docker, Azure Container Apps, and Azure DevOps. Use Microsoft Entra ID and role-based access for internal APIs. |
-| Data engineering | Build ingestion, validation, and reconciliation workflows with Microsoft Fabric and PySpark. Use automated tests to verify reporting behavior. |
-| Financial systems | Support market data, derivatives valuation, scenario NPV, hedging, and investment reporting workflows. |
-| Personal projects | Use Python and brokerage APIs for intraday market-data analysis, signal generation, and order execution. |
+| **Python, SQL** | API services, batch jobs, reporting, and data validation at Talcott Resolution; data pipelines at Optum |
+| **FastAPI** | The TalQL framework for market data, base valuation, and scenario NPV runs |
+| **Azure Container Apps and Jobs** | Long-running TalQL runs and GEAR report workers |
+| **Microsoft Fabric, PySpark** | Ingestion, validation, and reconciliation pipelines for Project Stellar |
+| **SQL Server, Oracle** | Financial and operational data, including SLA monitoring results in SQL Server |
+| **Supporting tools** | pandas, NumPy, Docker, Azure DevOps, Microsoft Entra ID, REST APIs |
+| **Financial systems** | Bloomberg market data, derivatives valuation, scenario NPV, hedging workflows, investment and actuarial reporting |
+
+My [personal projects](Projects.md#personal-projects) use the Alpaca, Alpha Vantage, and Yahoo Finance APIs for market data and order execution.
